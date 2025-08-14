@@ -1,0 +1,110 @@
+[
+    {
+        "category": "it",
+        "difficulty": "easy",
+        "question": "「HTML」は何の略称？",
+        "options": [
+            "Hyper Text Markup Language",
+            "Home Tool Markup Language",
+            "Hyperlinks and Text Markup Language",
+            "High Tech Modern Language"
+        ],
+        "answer": "Hyper Text Markup Language"
+    },
+    {
+        "category": "it",
+        "difficulty": "medium",
+        "question": "2007年に発売された初代iPhoneに搭載されていなかった主要な機能は次のうちどれ？",
+        "options": [
+            "App Store",
+            "タッチスクリーン",
+            "カメラ",
+            "Safariブラウザ"
+        ],
+        "answer": "App Store"
+    },
+    {
+        "category": "it",
+        "difficulty": "hard",
+        "question": "コンピュータの「チューリング・テスト」が評価しようとするものは何？",
+        "options": [
+            "人工知能",
+            "処理速度",
+            "グラフィック性能",
+            "ネットワークセキュリティ"
+        ],
+        "answer": "人工知能"
+    },
+    {
+        "category": "sports",
+        "difficulty": "easy",
+        "question": "サッカーで、手を使っても良い唯一のポジションは？",
+        "options": [
+            "ゴールキーパー",
+            "フォワード",
+            "ミッドフィールダー",
+            "ディフェンダー"
+        ],
+        "answer": "ゴールキーパー"
+    },
+    {
+        "category": "sports",
+        "difficulty": "medium",
+        "question": "テニスの4大大会（グランドスラム）に含まれないのはどれ？",
+        "options": [
+            "インディアンウェルズ・マスターズ",
+            "全豪オープン",
+            "全仏オープン",
+            "ウィンブルドン選手権"
+        ],
+        "answer": "インディアンウェルズ・マスターズ"
+    },
+    {
+        "category": "sports",
+        "difficulty": "hard",
+        "question": "近代オリンピックの父として知られる人物は誰？",
+        "options": [
+            "ピエール・ド・クーベルタン",
+            "アベベ・ビキラ",
+            "カール・ルイス",
+            "フアン・アントニオ・サマランチ"
+        ],
+        "answer": "ピエール・ド・クーベルタン"
+    },
+    {
+        "category": "science",
+        "difficulty": "easy",
+        "question": "水を表す化学式は？",
+        "options": [
+            "H2O",
+            "CO2",
+            "O2",
+            "N2"
+        ],
+        "answer": "H2O"
+    },
+    {
+        "category": "science",
+        "difficulty": "medium",
+        "question": "太陽系で最も大きな惑星は？",
+        "options": [
+            "木星",
+            "土星",
+            "地球",
+            "天王星"
+        ],
+        "answer": "木星"
+    },
+    {
+        "category": "science",
+        "difficulty": "hard",
+        "question": "「我思う、故に我あり」という言葉で知られる、近代哲学の父と呼ばれる人物は誰？",
+        "options": [
+            "ルネ・デカルト",
+            "アイザック・ニュートン",
+            "ガリレオ・ガリレイ",
+            "ソクラテス"
+        ],
+        "answer": "ルネ・デカルト"
+    }
+]
